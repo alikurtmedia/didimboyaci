@@ -1,0 +1,19 @@
+media:
+  input: resimler
+  output: /resimler
+  categories: [image]
+  rename: true
+content:
+  - name: galeri
+    label: Galeri
+    type: file
+    path: galeri.json
+    format: json
+    fields:
+      - name: fotograflar
+        label: Fotoğraflar
+        type: object
+        list: true
+        fields:
+          - { name: resim, label: Fotoğraf, type: image }
+          - { name: aciklama, label: Açıklama, type: string }
